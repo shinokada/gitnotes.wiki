@@ -1,1 +1,1 @@
-Welcome to the gitnotes wiki!
+Personal git notes.
