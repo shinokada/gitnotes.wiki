@@ -11,3 +11,7 @@
 0. [[Mulitple Accounts|2.5.-Mulitple-Accounts]]
 0. [[Branch and merge|2.6.-Branch-and-merge]]
 0. [[Git Asking Username And Password|2.7.-Git-Asking-Username-And-Password]]
+
+### [[☰|3.-Fork.md]] 3. Fork.md
+0. [[Synk|3.1.-Synk]]
+0. [[Pull|3.2.-Pull]]
