@@ -1,0 +1,21 @@
+
+## Git log
+
+```sh
+git log --oneline --all --graph
+```
+
+```sh
+git fetch
+git origin/master
+```
+
+## Rebase
+
+```sh
+git pull --rebase
+```
+
+Change the local on the top of the changes made by others(main repo).
+
+This create a 
