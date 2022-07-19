@@ -17,3 +17,7 @@
 ### [[☰|3.-Fork.md]] 3. Fork.md
 0. [[Sync|3.1.-Sync]]
 0. [[Pull|3.2.-Pull]]
+
+### [[☰|4.-Collaboration.md]] 4. Collaboration.md
+0. [[Rebase pull and push|4.1.-Rebase-pull-and-push]]
+0. [[Push|4.2.-Push]]
