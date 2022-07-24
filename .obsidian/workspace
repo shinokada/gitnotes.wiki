@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "5.-Advanced-Git/5.3.-Stashes.md.md",
+            "file": "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
             "mode": "source",
             "source": false
           }
@@ -77,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "5.-Advanced-Git/5.3.-Stashes.md.md",
+                "file": "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "5.-Advanced-Git/5.3.-Stashes.md.md",
+                "file": "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "5.-Advanced-Git/5.3.-Stashes.md.md"
+                "file": "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md"
               }
             }
           }
@@ -128,9 +128,10 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "2bc63c3d039f43f1",
+  "active": "30ece30bb18870b4",
   "lastOpenFiles": [
     "5.-Advanced-Git/5.2.-Merge-conflicts.md.md",
+    "5.-Advanced-Git/5.3.-Stashes.md.md",
     "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
     "2.-Basics.md",
     "1.-Vim-And-Git.md"
