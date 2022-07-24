@@ -1,0 +1,136 @@
+{
+  "main": {
+    "id": "d2d08f3a42147d0c",
+    "type": "split",
+    "children": [
+      {
+        "id": "30ece30bb18870b4",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "5.-Advanced-Git/5.1.-Advanced-git.md.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "83d8ac57c8e2c68f",
+    "type": "split",
+    "children": [
+      {
+        "id": "904a2c52b9d9f358",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2bc63c3d039f43f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "6311a37bee74b8c3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "d43e3029908c3071",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9d67f4bfea1b2251",
+    "type": "split",
+    "children": [
+      {
+        "id": "01e802d5f3ef165d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b15812223376a124",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "5.-Advanced-Git/5.1.-Advanced-git.md.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "3ce9840963e7231b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "5.-Advanced-Git/5.1.-Advanced-git.md.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ab5825fefba3bdd5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "f3da938d5882a42e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "5.-Advanced-Git/5.1.-Advanced-git.md.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "2bc63c3d039f43f1",
+  "lastOpenFiles": [
+    "2.-Basics.md",
+    "1.-Vim-And-Git.md"
+  ]
+}
