@@ -61,8 +61,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "9d67f4bfea1b2251",
@@ -131,8 +130,9 @@
   },
   "active": "30ece30bb18870b4",
   "lastOpenFiles": [
-    "5.-Advanced-Git/5.3.-Stashes.md.md",
+    "images/rebase1.png.png",
     "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
+    "5.-Advanced-Git/5.3.-Stashes.md.md",
     "5.-Advanced-Git/5.2.-Merge-conflicts.md.md",
     "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
     "2.-Basics.md",
