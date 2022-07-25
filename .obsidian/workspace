@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "5.-Advanced-Git/5.3.-Stashes.md.md",
+            "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
             "mode": "source",
             "source": false
           }
@@ -61,8 +61,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "9d67f4bfea1b2251",
@@ -78,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "5.-Advanced-Git/5.3.-Stashes.md.md",
+                "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "5.-Advanced-Git/5.3.-Stashes.md.md",
+                "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "5.-Advanced-Git/5.3.-Stashes.md.md"
+                "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md"
               }
             }
           }
@@ -131,9 +130,10 @@
   },
   "active": "30ece30bb18870b4",
   "lastOpenFiles": [
+    "5.-Advanced-Git/5.3.-Stashes.md.md",
+    "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
     "5.-Advanced-Git/5.2.-Merge-conflicts.md.md",
     "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
-    "5.-Advanced-Git/5.3.-Stashes.md.md",
     "2.-Basics.md",
     "1.-Vim-And-Git.md"
   ]
