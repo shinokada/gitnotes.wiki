@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
+            "file": "2.-Basics/2.2.-Images-With-Git.md",
             "mode": "source",
             "source": false
           }
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
+                "file": "2.-Basics/2.2.-Images-With-Git.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
+                "file": "2.-Basics/2.2.-Images-With-Git.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md"
+                "file": "2.-Basics/2.2.-Images-With-Git.md"
               }
             }
           }
@@ -131,8 +131,8 @@
   },
   "active": "213f1b6fb6508469",
   "lastOpenFiles": [
-    "5.-Advanced-Git/5.3.-Stashes.md.md",
     "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
+    "5.-Advanced-Git/5.3.-Stashes.md.md",
     "rebase1.png.md",
     "images/rebase1.png.png",
     "images/rebase1.png.md",
