@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "2.-Basics/2.2.-Images-With-Git.md",
+            "file": "5.-Advanced-Git/5.5.-Rebasing-to-Rewrite-History.md.md",
             "mode": "source",
             "source": false
           }
@@ -78,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2.-Basics/2.2.-Images-With-Git.md",
+                "file": "5.-Advanced-Git/5.5.-Rebasing-to-Rewrite-History.md.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2.-Basics/2.2.-Images-With-Git.md",
+                "file": "5.-Advanced-Git/5.5.-Rebasing-to-Rewrite-History.md.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.-Basics/2.2.-Images-With-Git.md"
+                "file": "5.-Advanced-Git/5.5.-Rebasing-to-Rewrite-History.md.md"
               }
             }
           }
@@ -132,6 +132,7 @@
   "active": "213f1b6fb6508469",
   "lastOpenFiles": [
     "5.-Advanced-Git/5.4.-Demystifying-Rebasing.md.md",
+    "5.-Advanced-Git/5.5.-Rebasing-to-Rewrite-History.md.md",
     "2.-Basics/2.2.-Images-With-Git.md",
     "5.-Advanced-Git/5.3.-Stashes.md.md",
     "rebase1.png.md",
@@ -139,7 +140,6 @@
     "images/rebase1.png.md",
     "5.-Advanced-Git/5.2.-Merge-conflicts.md.md",
     "5.-Advanced-Git/5.1.-How-Does-Git-Actually-Work.md.md",
-    "2.-Basics.md",
-    "1.-Vim-And-Git.md"
+    "2.-Basics.md"
   ]
 }
