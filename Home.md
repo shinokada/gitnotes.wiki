@@ -28,3 +28,6 @@
 0. [[Stashes.md|5.3.-Stashes.md]]
 0. [[Demystifying Rebasing.md|5.4.-Demystifying-Rebasing.md]]
 0. [[Rebasing to Rewrite History.md|5.5.-Rebasing-to-Rewrite-History.md]]
+
+### [[☰|6.-Version-Management.md]] 6. Version-Management.md
+0. [[Deleting Data|6.1.-Deleting-Data]]
